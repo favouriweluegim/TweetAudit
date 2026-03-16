@@ -1,0 +1,9 @@
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\TweetAudit.Worker.csproj.AssemblyReference.cache
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\TweetAudit.Worker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\TweetAudit.Worker.AssemblyInfoInputs.cache
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\TweetAudit.Worker.AssemblyInfo.cs
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\TweetAudit.Worker.csproj.CoreCompileInputs.cache
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\TweetAudit.Worker.sourcelink.json
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\TweetAudit.Worker.dll
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\refint\TweetAudit.Worker.dll
+C:\Users\JIMMY\source\repos\TweetAudit\TweetAudit.Worker\obj\Debug\net10.0\TweetAudit.Worker.pdb
